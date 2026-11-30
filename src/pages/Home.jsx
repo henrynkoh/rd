@@ -114,6 +114,84 @@ export function Home() {
           <a href={LINKS.activity}>Daily activity</a>
           <Link to="/studies">Open the 344 studies here</Link>
         </div>
+
+        <div className="sns-section">
+          <div className="sns-header">
+            <p className="kicker">SNS & Communication Networks</p>
+            <span className="sns-sub">Naver Blog, Band communities, and TikTok</span>
+          </div>
+          <div className="sns-grid">
+            <a
+              href={LINKS.naverBlog}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="sns-card"
+            >
+              <div className="sns-icon naver">N</div>
+              <div className="sns-info">
+                <span className="sns-name">Naver Blog</span>
+                <span className="sns-url">blog.naver.com/henrynkoh</span>
+              </div>
+              <span className="sns-arrow">↗</span>
+            </a>
+
+            <a
+              href={LINKS.bandPage}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="sns-card"
+            >
+              <div className="sns-icon band">BAND</div>
+              <div className="sns-info">
+                <span className="sns-name">Band Page</span>
+                <span className="sns-url">band.us/page/104740228</span>
+              </div>
+              <span className="sns-arrow">↗</span>
+            </a>
+
+            <a
+              href={LINKS.bandGroup}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="sns-card"
+            >
+              <div className="sns-icon band">BAND</div>
+              <div className="sns-info">
+                <span className="sns-name">Band Community</span>
+                <span className="sns-url">band.us/band/82687669/post</span>
+              </div>
+              <span className="sns-arrow">↗</span>
+            </a>
+
+            <a
+              href={LINKS.bandMyPost}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="sns-card"
+            >
+              <div className="sns-icon band">BAND</div>
+              <div className="sns-info">
+                <span className="sns-name">My Band Posts</span>
+                <span className="sns-url">band.us/my/post</span>
+              </div>
+              <span className="sns-arrow">↗</span>
+            </a>
+
+            <a
+              href={LINKS.tiktok}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="sns-card"
+            >
+              <div className="sns-icon tiktok">TikTok</div>
+              <div className="sns-info">
+                <span className="sns-name">TikTok Channel</span>
+                <span className="sns-url">@rightlydividingkjv</span>
+              </div>
+              <span className="sns-arrow">↗</span>
+            </a>
+          </div>
+        </div>
       </section>
     </>
   );

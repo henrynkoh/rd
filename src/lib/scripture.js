@@ -269,6 +269,11 @@ export const LINKS = {
   activity: "https://henrynkoh.github.io/rightlydividingkjv/activity.html",
   pages: "https://henrynkoh.github.io/rightlydividingkjv/",
   soundcare: "https://soundcarewa.com/",
+  naverBlog: "https://blog.naver.com/henrynkoh",
+  bandPage: "https://www.band.us/page/104740228",
+  bandGroup: "https://www.band.us/band/82687669/post",
+  bandMyPost: "https://www.band.us/my/post",
+  tiktok: "https://www.tiktok.com/@rightlydividingkjv",
 };
 
 export function youtubeSearch(title) {

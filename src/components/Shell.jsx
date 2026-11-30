@@ -42,6 +42,11 @@ export function Shell({ children }) {
           <a href={LINKS.master}>Master hub</a>
           <a href={LINKS.activity}>Daily activity</a>
           <a href={LINKS.soundcare}>SoundCare affiliate</a>
+          <a href={LINKS.naverBlog} target="_blank" rel="noopener noreferrer">Naver Blog</a>
+          <a href={LINKS.bandPage} target="_blank" rel="noopener noreferrer">Band Page</a>
+          <a href={LINKS.bandGroup} target="_blank" rel="noopener noreferrer">Band Community</a>
+          <a href={LINKS.bandMyPost} target="_blank" rel="noopener noreferrer">My Band</a>
+          <a href={LINKS.tiktok} target="_blank" rel="noopener noreferrer">TikTok</a>
         </p>
         <p className="fine">
           RightlyDividingKJV is an affiliate site of{" "}
