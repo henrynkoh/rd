@@ -10,6 +10,7 @@ import {
   hasExactForm,
   verseText,
 } from "../lib/scripture.js";
+import { videosForVerse, videoUrl } from "../lib/videos.js";
 
 function noteKey(slug, chapter, verse) {
   return `${slug}:${chapter}:${verse}`;
@@ -49,6 +50,7 @@ export function Desk() {
 
   const page = books ? chapterVerses(books, slug, chNum) : null;
   const line = books ? verseText(books, slug, chNum, vNum) : null;
+  const spoken = useMemo(() => videosForVerse(books, slug, chNum, vNum), [books, slug, chNum, vNum]);
 
   useEffect(() => {
     setPins(readPins());
@@ -157,6 +159,16 @@ export function Desk() {
               Lay this line beside others
             </button>
           </div>
+          {spoken.length > 0 && (
+            <p className="spoken">
+              <span className="kicker">Spoken on the channel</span>
+              {spoken.map((video) => (
+                <a key={video.id} href={videoUrl(video.id)} target="_blank" rel="noopener noreferrer">
+                  {video.title}
+                </a>
+              ))}
+            </p>
+          )}
           {chapterEnd > line.chapter && (
             <p className="quiet">
               This study names chapters {line.chapter}–{chapterEnd}.{" "}
