@@ -446,3 +446,9 @@ main { width: min(1180px, calc(100% - 2rem)); margin: 0 auto; padding: 1.25rem 0
 @media (prefers-reduced-motion: reduce) {
   * { scroll-behavior: auto !important; transition: none !important; }
 }
+
+.spoken { display: flex; flex-direction: column; gap: 0.3rem; margin: 1rem 0; padding: 0.75rem 1rem; border-left: 3px solid var(--gold); }
+.spoken a { color: inherit; }
+.latest { margin: 1.5rem 0; }
+.latest ul { margin: 0.5rem 0 0; padding-left: 1.2rem; }
+.latest li { margin: 0.3rem 0; }

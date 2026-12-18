@@ -8,6 +8,7 @@ import {
   verseText,
   LINKS,
 } from "../lib/scripture.js";
+import { VIDEOS, videoUrl } from "../lib/videos.js";
 
 const STEPS = [
   ["Read the line", "The words stand as they are written. Nothing is placed in front of them."],
@@ -113,6 +114,19 @@ export function Home() {
           <a href={LINKS.dashboard}>Mission control</a>
           <a href={LINKS.activity}>Daily activity</a>
           <Link to="/studies">Open the 344 studies here</Link>
+        </div>
+
+        <div className="latest">
+          <p className="kicker">Latest from the channel</p>
+          <ul>
+            {VIDEOS.slice(0, 5).map((video) => (
+              <li key={video.id}>
+                <a href={videoUrl(video.id)} target="_blank" rel="noopener noreferrer">
+                  {video.title}
+                </a>
+              </li>
+            ))}
+          </ul>
         </div>
 
         <div className="sns-section">
